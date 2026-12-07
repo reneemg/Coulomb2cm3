@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campo Coulomb · Laboratorio de electrostática</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="physics.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header class="mast"><div class="identity"><span class="mark" aria-hidden="true"></span><span>Campo <b>Coulomb</b></span></div><a class="back" href="index.html#indice">Volver al índice</a></header>
+<main>
+<section class="intro"><h1>Laboratorio de electrostática</h1><p>Coloca cargas puntuales y explora cómo se suman sus fuerzas y sus campos eléctricos.</p></section>
+<nav class="cases" aria-label="Casos de prueba">
+<button type="button" data-case="line">Atracción en 1D</button><button type="button" data-case="plane">Fuerzas en 2D</button><button type="button" data-case="field">Campo en tres puntos</button>
+</nav>
+<div class="layout">
+<aside class="sidebar">
+<section class="panel controls" aria-labelledby="config-title">
+<h2 id="config-title">Configuración</h2>
+<form id="configuration" novalidate>
+<div class="section-head"><h3>Cargas</h3><button id="add-charge" type="button" class="small">+ Carga</button></div>
+<div id="charges"></div>
+<label class="labeled target">Calcular fuerza sobre<select id="target"></select></label>
+<div class="section-head"><h3>Puntos de campo</h3><button id="add-point" type="button" class="small">+ Punto</button></div>
+<div id="points"></div>
+<button class="calculate">Calcular</button>
+<p id="error" role="alert" hidden></p>
+</form>
+</section>
+<section class="panel quick-guide" aria-labelledby="guide-title">
+<h2 id="guide-title">Cómo usar el simulador</h2>
+<p>Explora cómo cambian las fuerzas entre cargas y el campo eléctrico al moverlas.</p>
+<ol>
+<li>Elige uno de los tres casos de arriba.</li>
+<li>Arrastra las cargas o los puntos en el plano, o ajusta sus valores en Configuración.</li>
+<li>Elige la carga en «Calcular fuerza sobre» y consulta las flechas y las tablas de Resultados.</li>
+</ol>
+</section>
+</aside>
+<div class="workspace">
+<section class="panel plot" aria-labelledby="plot-title">
+<div class="section-head"><h2 id="plot-title">Plano de simulación</h2><div class="layers" aria-label="Vectores visibles"><label><input type="checkbox" id="show-force" checked> Fuerzas</label><label><input type="checkbox" id="show-field" checked> Campo</label></div></div>
+<p class="drag-help" id="drag-help">Arrastra las cargas o los puntos para moverlos. Arrastra el fondo para recorrer el plano y usa la rueda o los botones para hacer zoom.</p>
+<div class="plot-tools" role="group" aria-label="Controles de zoom">
+<button type="button" class="small" id="zoom-out" aria-label="Alejar">−</button>
+<button type="button" class="small" id="zoom-in" aria-label="Acercar">+</button>
+<button type="button" class="small" id="zoom-reset">Restablecer vista</button>
+</div>
+<canvas aria-describedby="drag-help" id="diagram" width="800" height="420" role="img" aria-label="Diagrama de las cargas, fuerzas y puntos de campo. Los valores se encuentran en las tablas de resultados."></canvas>
+<div class="legend"><span class="positive">● Positiva</span><span class="negative">● Negativa</span><span class="individual">━ Fuerza individual</span><span class="net">━ Fuerza neta</span><span class="field">━ Campo eléctrico</span></div>
+<p class="plot-note">Las flechas se escalan de forma independiente para fuerza y campo. Consulta las tablas para ver sus magnitudes.</p>
+</section>
+<section class="panel results" aria-labelledby="results-title">
+<div class="section-head"><h2 id="results-title">Resultados</h2><span id="status" role="status"></span></div>
+<div id="results"></div>
+</section>
+</div>
+</div>
+<footer><span>Cargas puntuales en el vacío</span><span>k = 8.99 × 10⁹ N·m²/C²</span></footer>
+</main>
+</body>
+</html>

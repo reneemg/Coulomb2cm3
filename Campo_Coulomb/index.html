@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campo Coulomb · Guía de electrostática</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="portada.css">
+</head>
+<body>
+<header class="mast">
+  <div class="identity"><span class="mark" aria-hidden="true"></span><span>Campo <b>Coulomb</b></span></div>
+  <nav class="topnav" aria-label="Navegación principal"><a href="#indice">Índice</a></nav>
+</header>
+<main class="guide">
+  <section class="hero">
+    <div>
+      <p class="subject">Mecánica y Electromagnetismo</p>
+      <h1>Fuerza y <em>campo eléctrico</em></h1>
+      <p class="lead">Explora cómo se atraen y se repelen las cargas. Empieza por la teoría o prueba tus predicciones en el simulador.</p>
+      <a class="action" href="simulador.html">Abrir simulador</a>
+    </div>
+    <figure>
+      <div class="sheet-title">Interacción eléctrica</div>
+      <div class="sketch" role="img" aria-label="Dos cargas de signos opuestos. Cada flecha apunta desde una carga hacia la otra.">
+        <span class="charge plus">+</span><i class="arrow right"></i><i class="arrow left"></i><span class="charge minus">−</span>
+      </div>
+      <figcaption>Dos cargas de signos opuestos se atraen con fuerzas de igual magnitud.</figcaption>
+    </figure>
+  </section>
+  <div class="reading">
+    <nav id="indice" aria-label="Índice de teoría">
+      <h2>Índice</h2>
+      <ol>
+        <li><a href="#cargas">Cargas puntuales</a></li>
+        <li><a href="#coulomb">Ley de Coulomb</a></li>
+        <li><a href="#campo">Campo eléctrico</a></li>
+        <li><a href="#suma">Superposición en 1D y 2D</a></li>
+        <li><a href="#ejemplo">Ejemplo resuelto</a></li>
+      </ol>
+    </nav>
+    <article aria-label="Teoría de electrostática">
+      <section id="cargas"><h2>Cargas puntuales</h2><p>Una carga eléctrica puede ser positiva o negativa. Dos cargas del mismo signo se repelen y dos de signos opuestos se atraen. Cuando el tamaño de los cuerpos es pequeño frente a su separación, podemos representar cada cuerpo como un punto con carga y posición.</p><p>El simulador acepta microculombios. Al calcular, convierte cada microculombio en una millonésima de culombio.</p></section>
+      <section id="coulomb"><h2>Ley de Coulomb</h2><p>La fuerza entre dos cargas en el vacío actúa a lo largo de la recta que las une. Su magnitud depende del producto de las cargas y del cuadrado de la distancia entre ellas.</p><p class="formula">F = k |q₁q₂| / r²</p><p>Usamos k = 8.99 × 10⁹ N·m²/C², las cargas en culombios y la distancia r en metros. El resultado se expresa en newtons. Si duplicas la separación, la magnitud de la fuerza se reduce a la cuarta parte.</p></section>
+      <section id="campo"><h2>Campo eléctrico</h2><p>El campo en un punto indica qué fuerza por unidad de carga experimentaría allí una carga de prueba positiva. El campo de una carga puntual positiva apunta hacia afuera. El de una negativa apunta hacia ella.</p><p class="formula">|E| = k |q| / r²</p><p>El campo se mide en N/C. Al colocar una carga de prueba en ese punto, su fuerza es el producto de su carga con signo por el vector campo. Una carga de prueba negativa experimenta una fuerza en sentido opuesto al campo.</p></section>
+      <section id="suma"><h2>Superposición en 1D y 2D</h2><p>Para hallar la fuerza neta sobre una carga, suma las fuerzas que ejercen las demás. En 1D basta elegir un sentido positivo y sumar con signo. En 2D suma por separado las componentes horizontales y verticales.</p><p class="formula">Fₓ = Σ Fᵢₓ &nbsp; · &nbsp; Fᵧ = Σ Fᵢᵧ</p><p>La magnitud resultante es √(Fₓ² + Fᵧ²). Para el campo se aplica la misma suma vectorial, evaluando todas las contribuciones en el punto elegido. Ese punto debe estar a una distancia distinta de cero de cada carga.</p></section>
+      <section id="ejemplo"><h2>Ejemplo resuelto</h2><p>Coloca +2 µC en x = 0 m y −3 µC en x = 2 m. Para hallar la fuerza sobre la primera carga, sustituye la separación y las magnitudes en la ley de Coulomb.</p><p class="formula">F = (8.99 × 10⁹)(2 × 10⁻⁶)(3 × 10⁻⁶) / 2²</p><p>La fuerza es <strong>0.013485 N hacia la derecha</strong>. La carga negativa se encuentra a la derecha y atrae a la positiva. En el simulador puedes duplicar la separación a 4 m y comprobar que la magnitud baja a 0.00337125 N.</p><a class="action" href="simulador.html?caso=line">Probar este ejemplo</a></section>
+    </article>
+  </div>
+<footer>Integrantes · Francisco Jorel Garcia Luna y Malagon Granados Rene Alejandro</footer></main>
+</body>
+</html>
